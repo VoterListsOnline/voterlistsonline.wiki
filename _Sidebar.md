@@ -2,7 +2,7 @@
   <li>
     Home
     <ul>
-      <li>Page1</li>
+      <li><a href="https://github.com/VoterListsOnline/voterlistsonline/wiki/Page1">Page1</a></li>
     </ul>
   </li>
 
